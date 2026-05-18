@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Buddy Progress</title>
+</head>
+<body>
+
+<h2>👥 Accountability Buddies</h2>
+
+<table border="1">
+
+    <tr>
+        <th>Name</th>
+        <th>Streak</th>
+        <th>Best</th>
+    </tr>
+
+    <tr th:each="u : ${users}">
+        <td th:text="${u.name}"></td>
+        <td th:text="${u.currentStreak}"></td>
+        <td th:text="${u.bestStreak}"></td>
+    </tr>
+
+</table>
+
+</body>
+</html>

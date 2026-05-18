@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Tasks</title>
+</head>
+<body>
+
+<h2>All Tasks</h2>
+
+<table border="1">
+
+    <tr>
+        <th>Title</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+
+    <tr th:each="task : ${tasks}">
+        <td th:text="${task.title}"></td>
+        <td th:text="${task.status}"></td>
+        <td>
+            <a th:href="@{'/task/mark-done/' + ${task.id}}">Mark Done</a>
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>
